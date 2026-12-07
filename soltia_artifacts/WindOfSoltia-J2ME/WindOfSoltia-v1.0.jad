@@ -1,0 +1,8 @@
+MIDlet-Name: Wind of Soltia
+MIDlet-Version: 1.0.0
+MIDlet-Vendor: SoltiaRetro
+MIDlet-1: Wind of Soltia, , SoltiaMIDlet
+MIDlet-Jar-URL: WindOfSoltia-v1.0.jar
+MIDlet-Jar-Size: 6188
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.1

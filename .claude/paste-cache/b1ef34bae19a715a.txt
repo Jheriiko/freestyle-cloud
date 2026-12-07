@@ -1,0 +1,9 @@
+por el JDK en el workflow de GitHub Actions contra las stubs oficiales de CLDC 1.1 / MIDP 2.0), ejecuta preverification (`proguard` o `preverify` con opción `-microedition` / `-cldc`) para generar bytecode válido para JVM J2ME, empaqueta `META-INF/MANIFEST.MF` con `MIDlet-Name`, `MIDlet-Version`, `MIDlet-Vendor`, `MIDlet-1`, `MicroEdition-Profile: MIDP-2.0`, `MicroEdition-Configuration: CLDC-1.1` y genera también el descriptor `WindOfSoltia-v1.0.jad` con el `MIDlet-Jar-Size` exacto.
+
+FLUJO DE COMPILACIÓN EN GITHUB ACTIONS Y ENTREGA EN /sdcard/Download:
+1. Configura el workflow `.github/workflows/build-apk.yml` con dos jobs en paralelo:
+   - Job `build-android`: Java 17/21 + Gradle (`./gradlew assembleDebug`) para generar el APK.
+   - Job `build-j2me`: descarga/usa los jars de stubs `cldcapi11` y `midpapi20` + ProGuard (`-microedition`) para compilar, preverificar y empaquetar `WindOfSoltia-v1.0.jar` y `WindOfSoltia-v1.0.jad`.
+2. Sube ambos outputs (el `.apk` y el `.jar` + `.jad`) como artifacts de GitHub Actions.
+3. Inicializa Git, sube al repositorio remoto con `gh` CLI ya autenticado, ejecuta y vigila con `gh run watch`; si falla algún paso lee `gh run view --log-failed`, corrige automáticamente y relanza hasta que ambos jobs queden en verde.
+4. Descarga los artifacts con `gh run download` y copia los archivos finales a `/sdcard/Download/WindOfSoltia-v1.0.apk`, `/sdcard/Download/WindOfSoltia-v1.0.jar` y `/sdcard/Download/WindOfSoltia-v1.0.jad` (y en `~/storage/shared/Download/`), verificando tamaños con `ls -lh`.

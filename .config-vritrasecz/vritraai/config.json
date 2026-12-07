@@ -1,0 +1,15 @@
+{
+  "api_key": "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",
+  "gemini_api_key": "",
+  "groq_api_key": "",
+  "mistral_api_key": "",
+  "nvidia_api_key": "",
+  "api_base": "openrouter",
+  "model": "openrouter/free",
+  "ai_enabled": true,
+  "last_gemini_model": "gemini-flash-latest",
+  "last_openrouter_model": "openrouter/free",
+  "last_groq_model": "openai/gpt-oss-120b",
+  "last_mistral_model": "codestral-2508",
+  "last_nvidia_model": "google/diffusiongemma-26b-a4b-it"
+}

@@ -1,0 +1,894 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@12.2.3
+2 info using node@v26.14.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/botwa/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm i @whiskeysockets/baileys pino
+8 verbose argv "i" "@whiskeysockets/baileys" "pino"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-12-06T16_25_02_124Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-12-06T16_25_02_124Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest @whiskeysockets/baileys@*
+16 silly packumentCache full:https://registry.npmjs.org/@whiskeysockets%2fbaileys cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/@whiskeysockets%2fbaileys 707ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/@whiskeysockets%2fbaileys set size:undefined disposed:false
+19 silly fetch manifest sharp@*
+20 silly packumentCache full:https://registry.npmjs.org/sharp cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/sharp 140ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/sharp set size:undefined disposed:false
+23 silly fetch manifest pino@*
+24 silly packumentCache full:https://registry.npmjs.org/pino cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/pino 148ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/pino set size:undefined disposed:false
+27 silly placeDep ROOT @whiskeysockets/baileys@7.1.0 OK for: botwa@1.0.0 want: *
+28 silly placeDep ROOT sharp@0.35.6 OK for: @whiskeysockets/baileys@7.1.0 want: *
+29 silly placeDep ROOT pino@10.4.0 OK for: botwa@1.0.0 want: *
+30 silly fetch manifest ws@^8.21.0
+31 silly packumentCache full:https://registry.npmjs.org/ws cache-miss
+32 silly fetch manifest long@^5.2.3
+33 silly packumentCache full:https://registry.npmjs.org/long cache-miss
+34 silly fetch manifest pino@^9.6
+35 silly packumentCache full:https://registry.npmjs.org/pino cache-miss
+36 silly fetch manifest p-queue@^9.0.0
+37 silly packumentCache full:https://registry.npmjs.org/p-queue cache-miss
+38 silly fetch manifest libsignal@^7.0.0
+39 silly packumentCache full:https://registry.npmjs.org/libsignal cache-miss
+40 http cache https://registry.npmjs.org/pino 62ms (cache hit)
+41 silly packumentCache full:https://registry.npmjs.org/pino set size:1279353 disposed:false
+42 silly fetch manifest lru-cache@^11.1.0
+43 silly packumentCache full:https://registry.npmjs.org/lru-cache cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/libsignal 191ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/libsignal set size:undefined disposed:false
+46 silly fetch manifest @hapi/boom@^9.1.3
+47 silly packumentCache full:https://registry.npmjs.org/@hapi%2fboom cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/long 227ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/long set size:undefined disposed:false
+50 silly fetch manifest protobufjs@^7.6.5
+51 silly packumentCache full:https://registry.npmjs.org/protobufjs cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/lru-cache 137ms (cache revalidated)
+53 silly packumentCache full:https://registry.npmjs.org/lru-cache set size:470825 disposed:false
+54 silly fetch manifest async-mutex@^0.5.0
+55 silly packumentCache full:https://registry.npmjs.org/async-mutex cache-miss
+56 http fetch GET 200 https://registry.npmjs.org/ws 269ms (cache miss)
+57 silly packumentCache full:https://registry.npmjs.org/ws set size:undefined disposed:false
+58 silly fetch manifest protococktail@^1.1029496320.1
+59 silly packumentCache full:https://registry.npmjs.org/protococktail cache-miss
+60 http fetch GET 200 https://registry.npmjs.org/p-queue 315ms (cache miss)
+61 silly packumentCache full:https://registry.npmjs.org/p-queue set size:undefined disposed:false
+62 silly fetch manifest music-metadata@^11.16.0
+63 silly packumentCache full:https://registry.npmjs.org/music-metadata cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/protobufjs 114ms (cache miss)
+65 silly packumentCache full:https://registry.npmjs.org/protobufjs set size:undefined disposed:false
+66 silly fetch manifest @cacheable/node-cache@^1.4.0
+67 silly packumentCache full:https://registry.npmjs.org/@cacheable%2fnode-cache cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/protococktail 332ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/protococktail set size:undefined disposed:false
+70 silly fetch manifest @whiskeysockets/baileys-core@^0.6.0
+71 silly packumentCache full:https://registry.npmjs.org/@whiskeysockets%2fbaileys-core cache-miss
+72 http fetch GET 200 https://registry.npmjs.org/@hapi%2fboom 420ms (cache miss)
+73 silly packumentCache full:https://registry.npmjs.org/@hapi%2fboom set size:undefined disposed:false
+74 silly fetch manifest semver@^7.8.6
+75 silly packumentCache full:https://registry.npmjs.org/semver cache-miss
+76 http fetch GET 200 https://registry.npmjs.org/async-mutex 380ms (cache miss)
+77 silly packumentCache full:https://registry.npmjs.org/async-mutex set size:undefined disposed:false
+78 silly fetch manifest @img/colour@^1.1.0
+79 silly packumentCache full:https://registry.npmjs.org/@img%2fcolour cache-miss
+80 http fetch GET 200 https://registry.npmjs.org/semver 57ms (cache revalidated)
+81 silly packumentCache full:https://registry.npmjs.org/semver set size:227320 disposed:false
+82 silly fetch manifest detect-libc@^2.1.2
+83 silly packumentCache full:https://registry.npmjs.org/detect-libc cache-miss
+84 http fetch GET 200 https://registry.npmjs.org/music-metadata 381ms (cache miss)
+85 silly packumentCache full:https://registry.npmjs.org/music-metadata set size:undefined disposed:false
+86 silly fetch manifest @img/sharp-linux-arm@0.35.6
+87 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm cache-miss
+88 http fetch GET 200 https://registry.npmjs.org/@img%2fcolour 147ms (cache miss)
+89 silly packumentCache full:https://registry.npmjs.org/@img%2fcolour set size:undefined disposed:false
+90 silly fetch manifest @img/sharp-linux-x64@0.35.6
+91 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 cache-miss
+92 http fetch GET 200 https://registry.npmjs.org/detect-libc 108ms (cache miss)
+93 silly packumentCache full:https://registry.npmjs.org/detect-libc set size:undefined disposed:false
+94 silly fetch manifest @img/sharp-win32-x64@0.35.6
+95 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-x64 cache-miss
+96 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-arm 77ms (cache revalidated)
+97 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm set size:118346 disposed:false
+98 silly fetch manifest @img/sharp-darwin-x64@0.35.6
+99 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-x64 cache-miss
+100 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-x64 69ms (cache revalidated)
+101 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 set size:117788 disposed:false
+102 silly fetch manifest @img/sharp-win32-ia32@0.35.6
+103 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-ia32 cache-miss
+104 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-x64 57ms (cache revalidated)
+105 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-x64 set size:118644 disposed:false
+106 silly fetch manifest @img/sharp-linux-arm64@0.35.6
+107 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 cache-miss
+108 http fetch GET 200 https://registry.npmjs.org/@cacheable%2fnode-cache 511ms (cache miss)
+109 silly packumentCache full:https://registry.npmjs.org/@cacheable%2fnode-cache set size:undefined disposed:false
+110 silly fetch manifest @img/sharp-linux-ppc64@0.35.6
+111 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-ppc64 cache-miss
+112 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-darwin-x64 153ms (cache revalidated)
+113 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-x64 set size:119728 disposed:false
+114 silly fetch manifest @img/sharp-linux-s390x@0.35.6
+115 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-s390x cache-miss
+116 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-arm64 132ms (cache revalidated)
+117 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 set size:119299 disposed:false
+118 silly fetch manifest @img/sharp-win32-arm64@0.35.6
+119 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-arm64 cache-miss
+120 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-ppc64 126ms (cache miss)
+121 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-ppc64 set size:undefined disposed:false
+122 silly fetch manifest @img/sharp-darwin-arm64@0.35.6
+123 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 cache-miss
+124 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-ia32 164ms (cache miss)
+125 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-ia32 set size:undefined disposed:false
+126 silly fetch manifest @img/sharp-linux-riscv64@0.35.6
+127 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-riscv64 cache-miss
+128 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-s390x 63ms (cache miss)
+129 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-s390x set size:undefined disposed:false
+130 silly fetch manifest @img/sharp-linuxmusl-x64@0.35.6
+131 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 cache-miss
+132 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-arm64 98ms (cache revalidated)
+133 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-arm64 set size:78754 disposed:false
+134 silly fetch manifest @img/sharp-freebsd-wasm32@0.35.6
+135 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-freebsd-wasm32 cache-miss
+136 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-darwin-arm64 91ms (cache revalidated)
+137 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 set size:121284 disposed:false
+138 silly fetch manifest @img/sharp-linuxmusl-arm64@0.35.6
+139 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 cache-miss
+140 http fetch GET 200 https://registry.npmjs.org/@whiskeysockets%2fbaileys-core 514ms (cache miss)
+141 silly packumentCache full:https://registry.npmjs.org/@whiskeysockets%2fbaileys-core set size:undefined disposed:false
+142 silly fetch manifest @img/sharp-libvips-linux-arm@1.3.5
+143 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm cache-miss
+144 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-riscv64 102ms (cache miss)
+145 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-riscv64 set size:undefined disposed:false
+146 silly fetch manifest @img/sharp-libvips-linux-x64@1.3.5
+147 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 cache-miss
+148 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 94ms (cache revalidated)
+149 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 set size:119600 disposed:false
+150 silly fetch manifest @img/sharp-libvips-darwin-x64@1.3.5
+151 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 cache-miss
+152 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 61ms (cache revalidated)
+153 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 set size:121114 disposed:false
+154 silly fetch manifest @img/sharp-libvips-linux-arm64@1.3.5
+155 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 cache-miss
+156 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm 55ms (cache revalidated)
+157 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm set size:108881 disposed:false
+158 silly fetch manifest @img/sharp-libvips-linux-ppc64@1.3.5
+159 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 cache-miss
+160 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-freebsd-wasm32 94ms (cache miss)
+161 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-freebsd-wasm32 set size:undefined disposed:false
+162 silly fetch manifest @img/sharp-libvips-linux-s390x@1.3.5
+163 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x cache-miss
+164 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 84ms (cache updated)
+165 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 set size:undefined disposed:false
+166 silly fetch manifest @img/sharp-libvips-darwin-arm64@1.3.5
+167 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 cache-miss
+168 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 73ms (cache miss)
+169 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 set size:undefined disposed:false
+170 silly fetch manifest @img/sharp-webcontainers-wasm32@0.35.6
+171 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-webcontainers-wasm32 cache-miss
+172 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 106ms (cache updated)
+173 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 set size:undefined disposed:false
+174 silly fetch manifest @img/sharp-libvips-linux-riscv64@1.3.5
+175 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 cache-miss
+176 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x 76ms (cache miss)
+177 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x set size:undefined disposed:false
+178 silly fetch manifest @img/sharp-libvips-linuxmusl-x64@1.3.5
+179 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 cache-miss
+180 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 107ms (cache updated)
+181 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 set size:undefined disposed:false
+182 silly fetch manifest @img/sharp-libvips-linuxmusl-arm64@1.3.5
+183 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 cache-miss
+184 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 91ms (cache updated)
+185 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 set size:undefined disposed:false
+186 silly fetch manifest sonic-boom@^4.0.1
+187 silly packumentCache full:https://registry.npmjs.org/sonic-boom cache-miss
+188 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 63ms (cache miss)
+189 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 set size:undefined disposed:false
+190 silly fetch manifest atomic-sleep@^1.0.0
+191 silly packumentCache full:https://registry.npmjs.org/atomic-sleep cache-miss
+192 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 74ms (cache updated)
+193 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 set size:undefined disposed:false
+194 silly fetch manifest real-require@^1.0.0
+195 silly packumentCache full:https://registry.npmjs.org/real-require cache-miss
+196 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 83ms (cache updated)
+197 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 set size:undefined disposed:false
+198 silly fetch manifest thread-stream@^4.0.0
+199 silly packumentCache full:https://registry.npmjs.org/thread-stream cache-miss
+200 http fetch GET 200 https://registry.npmjs.org/atomic-sleep 49ms (cache miss)
+201 silly packumentCache full:https://registry.npmjs.org/atomic-sleep set size:undefined disposed:false
+202 silly fetch manifest @pinojs/redact@^0.4.0
+203 silly packumentCache full:https://registry.npmjs.org/@pinojs%2fredact cache-miss
+204 http fetch GET 200 https://registry.npmjs.org/sonic-boom 86ms (cache miss)
+205 silly packumentCache full:https://registry.npmjs.org/sonic-boom set size:undefined disposed:false
+206 silly fetch manifest process-warning@^5.0.0
+207 silly packumentCache full:https://registry.npmjs.org/process-warning cache-miss
+208 http fetch GET 200 https://registry.npmjs.org/real-require 61ms (cache miss)
+209 silly packumentCache full:https://registry.npmjs.org/real-require set size:undefined disposed:false
+210 silly fetch manifest on-exit-leak-free@^2.1.0
+211 silly packumentCache full:https://registry.npmjs.org/on-exit-leak-free cache-miss
+212 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-webcontainers-wasm32 176ms (cache miss)
+213 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-webcontainers-wasm32 set size:undefined disposed:false
+214 silly fetch manifest pino-std-serializers@^7.0.0
+215 silly packumentCache full:https://registry.npmjs.org/pino-std-serializers cache-miss
+216 http fetch GET 200 https://registry.npmjs.org/thread-stream 75ms (cache miss)
+217 silly packumentCache full:https://registry.npmjs.org/thread-stream set size:undefined disposed:false
+218 silly fetch manifest safe-stable-stringify@^2.3.1
+219 silly packumentCache full:https://registry.npmjs.org/safe-stable-stringify cache-miss
+220 http fetch GET 200 https://registry.npmjs.org/@pinojs%2fredact 72ms (cache miss)
+221 silly packumentCache full:https://registry.npmjs.org/@pinojs%2fredact set size:undefined disposed:false
+222 silly fetch manifest quick-format-unescaped@^4.0.3
+223 silly packumentCache full:https://registry.npmjs.org/quick-format-unescaped cache-miss
+224 http fetch GET 200 https://registry.npmjs.org/process-warning 60ms (cache miss)
+225 silly packumentCache full:https://registry.npmjs.org/process-warning set size:undefined disposed:false
+226 silly fetch manifest pino-abstract-transport@^3.0.0
+227 silly packumentCache full:https://registry.npmjs.org/pino-abstract-transport cache-miss
+228 http fetch GET 200 https://registry.npmjs.org/pino-std-serializers 56ms (cache miss)
+229 silly packumentCache full:https://registry.npmjs.org/pino-std-serializers set size:undefined disposed:false
+230 http fetch GET 200 https://registry.npmjs.org/safe-stable-stringify 51ms (cache miss)
+231 silly packumentCache full:https://registry.npmjs.org/safe-stable-stringify set size:undefined disposed:false
+232 http fetch GET 200 https://registry.npmjs.org/quick-format-unescaped 49ms (cache miss)
+233 silly packumentCache full:https://registry.npmjs.org/quick-format-unescaped set size:undefined disposed:false
+234 http fetch GET 200 https://registry.npmjs.org/pino-abstract-transport 46ms (cache miss)
+235 silly packumentCache full:https://registry.npmjs.org/pino-abstract-transport set size:undefined disposed:false
+236 http fetch GET 200 https://registry.npmjs.org/on-exit-leak-free 206ms (cache miss)
+237 silly packumentCache full:https://registry.npmjs.org/on-exit-leak-free set size:undefined disposed:false
+238 silly placeDep ROOT @cacheable/node-cache@1.7.6 OK for: @whiskeysockets/baileys@7.1.0 want: ^1.4.0
+239 silly placeDep ROOT @hapi/boom@9.1.4 OK for: @whiskeysockets/baileys@7.1.0 want: ^9.1.3
+240 silly placeDep ROOT @whiskeysockets/baileys-core@0.6.0 OK for: @whiskeysockets/baileys@7.1.0 want: ^0.6.0
+241 silly placeDep ROOT async-mutex@0.5.0 OK for: @whiskeysockets/baileys@7.1.0 want: ^0.5.0
+242 silly placeDep ROOT libsignal@7.0.0 OK for: @whiskeysockets/baileys@7.1.0 want: ^7.0.0
+243 silly placeDep ROOT long@5.3.2 OK for: @whiskeysockets/baileys@7.1.0 want: ^5.2.3
+244 silly placeDep ROOT lru-cache@11.5.4 OK for: @whiskeysockets/baileys@7.1.0 want: ^11.1.0
+245 silly placeDep ROOT music-metadata@11.16.1 OK for: @whiskeysockets/baileys@7.1.0 want: ^11.16.0
+246 silly placeDep ROOT p-queue@9.3.5 OK for: @whiskeysockets/baileys@7.1.0 want: ^9.0.0
+247 silly placeDep node_modules/@whiskeysockets/baileys pino@9.14.0 OK for: @whiskeysockets/baileys@7.1.0 want: ^9.6
+248 silly placeDep ROOT protobufjs@7.6.6 OK for: @whiskeysockets/baileys@7.1.0 want: ^7.6.5
+249 silly placeDep ROOT protococktail@1.1029496320.1 OK for: @whiskeysockets/baileys@7.1.0 want: ^1.1029496320.1
+250 silly placeDep ROOT ws@8.23.1 OK for: @whiskeysockets/baileys@7.1.0 want: ^8.21.0
+251 silly fetch manifest keyv@^5.5.5
+252 silly packumentCache full:https://registry.npmjs.org/keyv cache-miss
+253 silly fetch manifest cacheable@^2.3.1
+254 silly packumentCache full:https://registry.npmjs.org/cacheable cache-miss
+255 silly fetch manifest hookified@^1.14.0
+256 silly packumentCache full:https://registry.npmjs.org/hookified cache-miss
+257 silly fetch manifest @hapi/hoek@9.x.x
+258 silly packumentCache full:https://registry.npmjs.org/@hapi%2fhoek cache-miss
+259 silly fetch manifest tslib@^2.4.0
+260 silly packumentCache full:https://registry.npmjs.org/tslib cache-miss
+261 http fetch GET 200 https://registry.npmjs.org/tslib 58ms (cache revalidated)
+262 silly packumentCache full:https://registry.npmjs.org/tslib set size:111280 disposed:false
+263 silly fetch manifest debug@^4.4.3
+264 silly packumentCache full:https://registry.npmjs.org/debug cache-miss
+265 http fetch GET 200 https://registry.npmjs.org/hookified 68ms (cache revalidated)
+266 silly packumentCache full:https://registry.npmjs.org/hookified set size:179723 disposed:false
+267 silly fetch manifest strtok3@^10.3.5
+268 silly packumentCache full:https://registry.npmjs.org/strtok3 cache-miss
+269 http fetch GET 200 https://registry.npmjs.org/keyv 84ms (cache revalidated)
+270 silly packumentCache full:https://registry.npmjs.org/keyv set size:286105 disposed:false
+271 silly fetch manifest win-guid@^0.2.1
+272 silly packumentCache full:https://registry.npmjs.org/win-guid cache-miss
+273 http fetch GET 200 https://registry.npmjs.org/debug 90ms (cache revalidated)
+274 silly packumentCache full:https://registry.npmjs.org/debug set size:195840 disposed:false
+275 silly fetch manifest file-type@^21.3.4
+276 silly packumentCache full:https://registry.npmjs.org/file-type cache-miss
+277 http fetch GET 200 https://registry.npmjs.org/strtok3 100ms (cache miss)
+278 silly packumentCache full:https://registry.npmjs.org/strtok3 set size:undefined disposed:false
+279 silly fetch manifest media-typer@^2.0.0
+280 silly packumentCache full:https://registry.npmjs.org/media-typer cache-miss
+281 http fetch GET 200 https://registry.npmjs.org/win-guid 98ms (cache miss)
+282 silly packumentCache full:https://registry.npmjs.org/win-guid set size:undefined disposed:false
+283 silly fetch manifest token-types@^6.1.2
+284 silly packumentCache full:https://registry.npmjs.org/token-types cache-miss
+285 http fetch GET 200 https://registry.npmjs.org/cacheable 212ms (cache revalidated)
+286 silly packumentCache full:https://registry.npmjs.org/cacheable set size:120061 disposed:false
+287 silly fetch manifest content-type@^2.1.0
+288 silly packumentCache full:https://registry.npmjs.org/content-type cache-miss
+289 http fetch GET 200 https://registry.npmjs.org/media-typer 45ms (cache miss)
+290 silly packumentCache full:https://registry.npmjs.org/media-typer set size:undefined disposed:false
+291 silly fetch manifest @tokenizer/token@^0.3.0
+292 silly packumentCache full:https://registry.npmjs.org/@tokenizer%2ftoken cache-miss
+293 http fetch GET 200 https://registry.npmjs.org/content-type 38ms (cache miss)
+294 silly packumentCache full:https://registry.npmjs.org/content-type set size:undefined disposed:false
+295 silly fetch manifest uint8array-extras@^1.5.0
+296 silly packumentCache full:https://registry.npmjs.org/uint8array-extras cache-miss
+297 http fetch GET 200 https://registry.npmjs.org/file-type 96ms (cache miss)
+298 silly packumentCache full:https://registry.npmjs.org/file-type set size:undefined disposed:false
+299 silly fetch manifest @borewit/text-codec@^0.2.2
+300 silly packumentCache full:https://registry.npmjs.org/@borewit%2ftext-codec cache-miss
+301 http fetch GET 200 https://registry.npmjs.org/uint8array-extras 39ms (cache miss)
+302 silly packumentCache full:https://registry.npmjs.org/uint8array-extras set size:undefined disposed:false
+303 silly fetch manifest p-timeout@^7.0.0
+304 silly packumentCache full:https://registry.npmjs.org/p-timeout cache-miss
+305 http fetch GET 200 https://registry.npmjs.org/p-timeout 66ms (cache miss)
+306 silly packumentCache full:https://registry.npmjs.org/p-timeout set size:undefined disposed:false
+307 silly fetch manifest eventemitter3@^5.0.4
+308 silly packumentCache full:https://registry.npmjs.org/eventemitter3 cache-miss
+309 http fetch GET 200 https://registry.npmjs.org/token-types 246ms (cache miss)
+310 silly packumentCache full:https://registry.npmjs.org/token-types set size:undefined disposed:false
+311 silly fetch manifest real-require@^0.2.0
+312 silly packumentCache full:https://registry.npmjs.org/real-require cache-miss
+313 http fetch GET 200 https://registry.npmjs.org/eventemitter3 89ms (cache miss)
+314 silly packumentCache full:https://registry.npmjs.org/eventemitter3 set size:undefined disposed:false
+315 silly fetch manifest thread-stream@^3.0.0
+316 silly packumentCache full:https://registry.npmjs.org/thread-stream cache-miss
+317 http cache https://registry.npmjs.org/real-require 29ms (cache hit)
+318 silly packumentCache full:https://registry.npmjs.org/real-require set size:10846 disposed:false
+319 silly fetch manifest pino-abstract-transport@^2.0.0
+320 silly packumentCache full:https://registry.npmjs.org/pino-abstract-transport cache-miss
+321 http cache https://registry.npmjs.org/thread-stream 21ms (cache hit)
+322 silly packumentCache full:https://registry.npmjs.org/thread-stream set size:137458 disposed:false
+323 silly fetch manifest @types/node@>=13.7.0
+324 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+325 http fetch GET 200 https://registry.npmjs.org/@hapi%2fhoek 505ms (cache miss)
+326 silly packumentCache full:https://registry.npmjs.org/@hapi%2fhoek set size:undefined disposed:false
+327 silly fetch manifest @protobufjs/path@^1.1.2
+328 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2fpath cache-miss
+329 http cache https://registry.npmjs.org/pino-abstract-transport 30ms (cache hit)
+330 silly packumentCache full:https://registry.npmjs.org/pino-abstract-transport set size:28649 disposed:false
+331 silly fetch manifest @protobufjs/pool@^1.1.0
+332 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2fpool cache-miss
+333 http fetch GET 200 https://registry.npmjs.org/@protobufjs%2fpool 60ms (cache miss)
+334 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2fpool set size:undefined disposed:false
+335 silly fetch manifest @protobufjs/utf8@^1.1.1
+336 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2futf8 cache-miss
+337 http fetch GET 200 https://registry.npmjs.org/@protobufjs%2fpath 83ms (cache miss)
+338 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2fpath set size:undefined disposed:false
+339 silly fetch manifest @protobufjs/fetch@^1.1.1
+340 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2ffetch cache-miss
+341 http fetch GET 200 https://registry.npmjs.org/@borewit%2ftext-codec 316ms (cache miss)
+342 silly packumentCache full:https://registry.npmjs.org/@borewit%2ftext-codec set size:undefined disposed:false
+343 silly fetch manifest @protobufjs/float@^1.0.2
+344 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2ffloat cache-miss
+345 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 145ms (cache revalidated)
+346 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:11226587 disposed:false
+347 silly fetch manifest @protobufjs/base64@^1.1.2
+348 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2fbase64 cache-miss
+349 http fetch GET 200 https://registry.npmjs.org/@protobufjs%2ffloat 339ms (cache miss)
+350 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2ffloat set size:undefined disposed:false
+351 silly fetch manifest @protobufjs/codegen@^2.0.5
+352 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2fcodegen cache-miss
+353 http fetch GET 200 https://registry.npmjs.org/@protobufjs%2futf8 362ms (cache miss)
+354 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2futf8 set size:undefined disposed:false
+355 silly fetch manifest @protobufjs/aspromise@^1.1.2
+356 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2faspromise cache-miss
+357 http fetch GET 200 https://registry.npmjs.org/@protobufjs%2ffetch 358ms (cache miss)
+358 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2ffetch set size:undefined disposed:false
+359 silly fetch manifest @protobufjs/eventemitter@^1.1.1
+360 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2feventemitter cache-miss
+361 http fetch GET 200 https://registry.npmjs.org/@tokenizer%2ftoken 732ms (cache miss)
+362 silly packumentCache full:https://registry.npmjs.org/@tokenizer%2ftoken set size:undefined disposed:false
+363 http fetch GET 200 https://registry.npmjs.org/@protobufjs%2fbase64 91ms (cache miss)
+364 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2fbase64 set size:undefined disposed:false
+365 http fetch GET 200 https://registry.npmjs.org/@protobufjs%2fcodegen 63ms (cache miss)
+366 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2fcodegen set size:undefined disposed:false
+367 http fetch GET 200 https://registry.npmjs.org/@protobufjs%2faspromise 60ms (cache miss)
+368 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2faspromise set size:undefined disposed:false
+369 http fetch GET 200 https://registry.npmjs.org/@protobufjs%2feventemitter 56ms (cache miss)
+370 silly packumentCache full:https://registry.npmjs.org/@protobufjs%2feventemitter set size:undefined disposed:false
+371 silly placeDep ROOT cacheable@2.5.0 OK for: @cacheable/node-cache@1.7.6 want: ^2.3.1
+372 silly placeDep ROOT hookified@1.15.1 OK for: @cacheable/node-cache@1.7.6 want: ^1.14.0
+373 silly placeDep ROOT keyv@5.6.0 OK for: @cacheable/node-cache@1.7.6 want: ^5.5.5
+374 silly fetch manifest keyv@^5.6.0
+375 silly packumentCache full:https://registry.npmjs.org/keyv cache-hit
+376 silly fetch manifest qified@^0.10.1
+377 silly packumentCache full:https://registry.npmjs.org/qified cache-miss
+378 silly fetch manifest hookified@^1.15.0
+379 silly packumentCache full:https://registry.npmjs.org/hookified cache-hit
+380 silly fetch manifest @cacheable/utils@^2.5.0
+381 silly packumentCache full:https://registry.npmjs.org/@cacheable%2futils cache-miss
+382 silly fetch manifest @cacheable/memory@^2.2.0
+383 silly packumentCache full:https://registry.npmjs.org/@cacheable%2fmemory cache-miss
+384 silly fetch manifest @keyv/serialize@^1.1.1
+385 silly packumentCache full:https://registry.npmjs.org/@keyv%2fserialize cache-miss
+386 http fetch GET 200 https://registry.npmjs.org/@keyv%2fserialize 159ms (cache revalidated)
+387 silly packumentCache full:https://registry.npmjs.org/@keyv%2fserialize set size:23172 disposed:false
+388 http fetch GET 200 https://registry.npmjs.org/qified 199ms (cache revalidated)
+389 silly packumentCache full:https://registry.npmjs.org/qified set size:79956 disposed:false
+390 http fetch GET 200 https://registry.npmjs.org/@cacheable%2futils 239ms (cache revalidated)
+391 silly packumentCache full:https://registry.npmjs.org/@cacheable%2futils set size:41932 disposed:false
+392 http fetch GET 200 https://registry.npmjs.org/@cacheable%2fmemory 309ms (cache revalidated)
+393 silly packumentCache full:https://registry.npmjs.org/@cacheable%2fmemory set size:35099 disposed:false
+394 silly placeDep ROOT @hapi/hoek@9.3.0 OK for: @hapi/boom@9.1.4 want: 9.x.x
+395 silly placeDep ROOT tslib@2.9.1 OK for: async-mutex@0.5.0 want: ^2.4.0
+396 silly placeDep ROOT @cacheable/memory@2.2.0 OK for: cacheable@2.5.0 want: ^2.2.0
+397 silly placeDep ROOT @cacheable/utils@2.5.0 OK for: cacheable@2.5.0 want: ^2.5.0
+398 silly placeDep ROOT qified@0.10.1 OK for: cacheable@2.5.0 want: ^0.10.1
+399 silly fetch manifest @keyv/bigmap@^1.3.1
+400 silly packumentCache full:https://registry.npmjs.org/@keyv%2fbigmap cache-miss
+401 silly fetch manifest hashery@^1.5.1
+402 silly packumentCache full:https://registry.npmjs.org/hashery cache-miss
+403 silly fetch manifest hookified@^2.1.1
+404 silly packumentCache full:https://registry.npmjs.org/hookified cache-hit
+405 http fetch GET 200 https://registry.npmjs.org/hashery 54ms (cache revalidated)
+406 silly packumentCache full:https://registry.npmjs.org/hashery set size:97760 disposed:false
+407 http fetch GET 200 https://registry.npmjs.org/@keyv%2fbigmap 216ms (cache revalidated)
+408 silly packumentCache full:https://registry.npmjs.org/@keyv%2fbigmap set size:58587 disposed:false
+409 silly placeDep ROOT @keyv/bigmap@1.3.1 OK for: @cacheable/memory@2.2.0 want: ^1.3.1
+410 silly fetch manifest hashery@^1.4.0
+411 silly packumentCache full:https://registry.npmjs.org/hashery cache-hit
+412 silly placeDep ROOT hashery@1.5.1 OK for: @cacheable/utils@2.5.0 want: ^1.5.1
+413 silly placeDep ROOT @keyv/serialize@1.1.1 OK for: keyv@5.6.0 want: ^1.1.1
+414 silly placeDep ROOT @borewit/text-codec@0.2.3 OK for: music-metadata@11.16.1 want: ^0.2.2
+415 silly placeDep ROOT @tokenizer/token@0.3.0 OK for: music-metadata@11.16.1 want: ^0.3.0
+416 silly placeDep ROOT content-type@2.1.0 OK for: music-metadata@11.16.1 want: ^2.1.0
+417 silly placeDep ROOT debug@4.4.3 OK for: music-metadata@11.16.1 want: ^4.4.3
+418 silly placeDep ROOT file-type@21.3.4 OK for: music-metadata@11.16.1 want: ^21.3.4
+419 silly placeDep ROOT media-typer@2.0.0 OK for: music-metadata@11.16.1 want: ^2.0.0
+420 silly placeDep ROOT strtok3@10.8.0 OK for: music-metadata@11.16.1 want: ^10.3.5
+421 silly placeDep ROOT token-types@6.2.0 OK for: music-metadata@11.16.1 want: ^6.1.2
+422 silly placeDep ROOT uint8array-extras@1.6.0 OK for: music-metadata@11.16.1 want: ^1.5.0
+423 silly placeDep ROOT win-guid@0.2.1 OK for: music-metadata@11.16.1 want: ^0.2.1
+424 silly fetch manifest ms@^2.1.3
+425 silly packumentCache full:https://registry.npmjs.org/ms cache-miss
+426 silly fetch manifest strtok3@^10.3.4
+427 silly packumentCache full:https://registry.npmjs.org/strtok3 cache-miss
+428 silly fetch manifest token-types@^6.1.1
+429 silly packumentCache full:https://registry.npmjs.org/token-types cache-miss
+430 silly fetch manifest uint8array-extras@^1.4.0
+431 silly packumentCache full:https://registry.npmjs.org/uint8array-extras cache-miss
+432 silly fetch manifest @tokenizer/inflate@^0.4.1
+433 silly packumentCache full:https://registry.npmjs.org/@tokenizer%2finflate cache-miss
+434 http cache https://registry.npmjs.org/token-types 18ms (cache hit)
+435 silly packumentCache full:https://registry.npmjs.org/token-types set size:158889 disposed:false
+436 silly fetch manifest ieee754@^1.2.1
+437 silly packumentCache full:https://registry.npmjs.org/ieee754 cache-miss
+438 http cache https://registry.npmjs.org/uint8array-extras 29ms (cache hit)
+439 silly packumentCache full:https://registry.npmjs.org/uint8array-extras set size:38915 disposed:false
+440 http cache https://registry.npmjs.org/strtok3 35ms (cache hit)
+441 silly packumentCache full:https://registry.npmjs.org/strtok3 set size:466003 disposed:false
+442 http fetch GET 200 https://registry.npmjs.org/ieee754 38ms (cache miss)
+443 silly packumentCache full:https://registry.npmjs.org/ieee754 set size:undefined disposed:false
+444 http fetch GET 200 https://registry.npmjs.org/ms 84ms (cache revalidated)
+445 silly packumentCache full:https://registry.npmjs.org/ms set size:92208 disposed:false
+446 http fetch GET 200 https://registry.npmjs.org/@tokenizer%2finflate 323ms (cache miss)
+447 silly packumentCache full:https://registry.npmjs.org/@tokenizer%2finflate set size:undefined disposed:false
+448 silly placeDep ROOT ms@2.1.3 OK for: debug@4.4.3 want: ^2.1.3
+449 silly placeDep ROOT @tokenizer/inflate@0.4.1 OK for: file-type@21.3.4 want: ^0.4.1
+450 silly placeDep ROOT eventemitter3@5.0.4 OK for: p-queue@9.3.5 want: ^5.0.4
+451 silly placeDep ROOT p-timeout@7.0.2 OK for: p-queue@9.3.5 want: ^7.0.0
+452 silly placeDep ROOT @pinojs/redact@0.4.0 OK for: pino@10.4.0 want: ^0.4.0
+453 silly placeDep ROOT atomic-sleep@1.0.0 OK for: pino@10.4.0 want: ^1.0.0
+454 silly placeDep ROOT on-exit-leak-free@2.1.2 OK for: pino@10.4.0 want: ^2.1.0
+455 silly placeDep ROOT pino-abstract-transport@3.0.0 OK for: pino@10.4.0 want: ^3.0.0
+456 silly placeDep ROOT pino-std-serializers@7.1.0 OK for: pino@10.4.0 want: ^7.0.0
+457 silly placeDep ROOT process-warning@5.1.1 OK for: pino@10.4.0 want: ^5.0.0
+458 silly placeDep ROOT quick-format-unescaped@4.0.4 OK for: pino@10.4.0 want: ^4.0.3
+459 silly placeDep ROOT real-require@1.0.0 OK for: pino@10.4.0 want: ^1.0.0
+460 silly placeDep ROOT safe-stable-stringify@2.5.0 OK for: pino@10.4.0 want: ^2.3.1
+461 silly placeDep ROOT sonic-boom@4.2.1 OK for: pino@10.4.0 want: ^4.0.1
+462 silly placeDep ROOT thread-stream@4.2.1 OK for: pino@10.4.0 want: ^4.0.0
+463 silly fetch manifest split2@^4.0.0
+464 silly packumentCache full:https://registry.npmjs.org/split2 cache-miss
+465 http fetch GET 200 https://registry.npmjs.org/split2 286ms (cache revalidated)
+466 silly packumentCache full:https://registry.npmjs.org/split2 set size:47438 disposed:false
+467 silly placeDep ROOT split2@4.2.0 OK for: pino-abstract-transport@3.0.0 want: ^4.0.0
+468 silly placeDep ROOT @protobufjs/aspromise@1.1.2 OK for: protobufjs@7.6.6 want: ^1.1.2
+469 silly placeDep ROOT @protobufjs/base64@1.1.2 OK for: protobufjs@7.6.6 want: ^1.1.2
+470 silly placeDep ROOT @protobufjs/codegen@2.0.5 OK for: protobufjs@7.6.6 want: ^2.0.5
+471 silly placeDep ROOT @protobufjs/eventemitter@1.1.1 OK for: protobufjs@7.6.6 want: ^1.1.1
+472 silly placeDep ROOT @protobufjs/fetch@1.1.1 OK for: protobufjs@7.6.6 want: ^1.1.1
+473 silly placeDep ROOT @protobufjs/float@1.0.2 OK for: protobufjs@7.6.6 want: ^1.0.2
+474 silly placeDep ROOT @protobufjs/path@1.1.2 OK for: protobufjs@7.6.6 want: ^1.1.2
+475 silly placeDep ROOT @protobufjs/pool@1.1.0 OK for: protobufjs@7.6.6 want: ^1.1.0
+476 silly placeDep ROOT @protobufjs/utf8@1.1.2 OK for: protobufjs@7.6.6 want: ^1.1.1
+477 silly placeDep ROOT @types/node@26.6.11 OK for: protobufjs@7.6.6 want: >=13.7.0
+478 silly fetch manifest undici-types@~8.9.0
+479 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+480 http fetch GET 200 https://registry.npmjs.org/undici-types 60ms (cache revalidated)
+481 silly packumentCache full:https://registry.npmjs.org/undici-types set size:305647 disposed:false
+482 silly placeDep ROOT undici-types@8.9.0 OK for: @types/node@26.6.11 want: ~8.9.0
+483 silly placeDep node_modules/qified hookified@2.2.0 OK for: qified@0.10.1 want: ^2.1.1
+484 silly placeDep ROOT @img/colour@1.1.0 OK for: sharp@0.35.6 want: ^1.1.0
+485 silly placeDep ROOT @img/sharp-darwin-arm64@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+486 silly placeDep ROOT @img/sharp-darwin-x64@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+487 silly placeDep ROOT @img/sharp-freebsd-wasm32@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+488 silly placeDep ROOT @img/sharp-libvips-darwin-arm64@1.3.5 OK for: sharp@0.35.6 want: 1.3.5
+489 silly placeDep ROOT @img/sharp-libvips-darwin-x64@1.3.5 OK for: sharp@0.35.6 want: 1.3.5
+490 silly placeDep ROOT @img/sharp-libvips-linux-arm@1.3.5 OK for: sharp@0.35.6 want: 1.3.5
+491 silly placeDep ROOT @img/sharp-libvips-linux-arm64@1.3.5 OK for: sharp@0.35.6 want: 1.3.5
+492 silly placeDep ROOT @img/sharp-libvips-linux-ppc64@1.3.5 OK for: sharp@0.35.6 want: 1.3.5
+493 silly placeDep ROOT @img/sharp-libvips-linux-riscv64@1.3.5 OK for: sharp@0.35.6 want: 1.3.5
+494 silly placeDep ROOT @img/sharp-libvips-linux-s390x@1.3.5 OK for: sharp@0.35.6 want: 1.3.5
+495 silly placeDep ROOT @img/sharp-libvips-linux-x64@1.3.5 OK for: sharp@0.35.6 want: 1.3.5
+496 silly placeDep ROOT @img/sharp-libvips-linuxmusl-arm64@1.3.5 OK for: sharp@0.35.6 want: 1.3.5
+497 silly placeDep ROOT @img/sharp-libvips-linuxmusl-x64@1.3.5 OK for: sharp@0.35.6 want: 1.3.5
+498 silly placeDep ROOT @img/sharp-linux-arm@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+499 silly placeDep ROOT @img/sharp-linux-arm64@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+500 silly placeDep ROOT @img/sharp-linux-ppc64@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+501 silly placeDep ROOT @img/sharp-linux-riscv64@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+502 silly placeDep ROOT @img/sharp-linux-s390x@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+503 silly placeDep ROOT @img/sharp-linux-x64@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+504 silly placeDep ROOT @img/sharp-linuxmusl-arm64@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+505 silly placeDep ROOT @img/sharp-linuxmusl-x64@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+506 silly placeDep ROOT @img/sharp-webcontainers-wasm32@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+507 silly placeDep ROOT @img/sharp-win32-arm64@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+508 silly placeDep ROOT @img/sharp-win32-ia32@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+509 silly placeDep ROOT @img/sharp-win32-x64@0.35.6 OK for: sharp@0.35.6 want: 0.35.6
+510 silly placeDep ROOT detect-libc@2.1.2 OK for: sharp@0.35.6 want: ^2.1.2
+511 silly placeDep ROOT semver@7.8.6 OK for: sharp@0.35.6 want: ^7.8.6
+512 silly fetch manifest @img/sharp-wasm32@0.35.6
+513 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 cache-miss
+514 silly fetch manifest @img/sharp-wasm32@0.35.6
+515 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 cache-miss
+516 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-wasm32 225ms (cache miss)
+517 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 set size:undefined disposed:false
+518 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-wasm32 247ms (cache miss)
+519 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 set size:undefined disposed:false
+520 silly placeDep ROOT @img/sharp-wasm32@0.35.6 OK for: @img/sharp-freebsd-wasm32@0.35.6 want: 0.35.6
+521 silly fetch manifest @emnapi/runtime@^1.11.3
+522 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime cache-miss
+523 http fetch GET 200 https://registry.npmjs.org/@emnapi%2fruntime 67ms (cache miss)
+524 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime set size:undefined disposed:false
+525 silly placeDep ROOT @emnapi/runtime@1.11.3 OK for: @img/sharp-wasm32@0.35.6 want: ^1.11.3
+526 silly placeDep ROOT ieee754@1.2.1 OK for: token-types@6.2.0 want: ^1.2.1
+527 silly placeDep node_modules/@whiskeysockets/baileys pino-abstract-transport@2.0.0 OK for: pino@9.14.0 want: ^2.0.0
+528 silly placeDep node_modules/@whiskeysockets/baileys real-require@0.2.0 OK for: pino@9.14.0 want: ^0.2.0
+529 silly placeDep node_modules/@whiskeysockets/baileys thread-stream@3.2.0 OK for: pino@9.14.0 want: ^3.0.0
+530 silly reify moves {}
+531 silly audit bulk request {
+531 silly audit   '@whiskeysockets/baileys': [ '7.1.0' ],
+531 silly audit   sharp: [ '0.35.6' ],
+531 silly audit   pino: [ '10.4.0', '9.14.0' ],
+531 silly audit   '@cacheable/node-cache': [ '1.7.6' ],
+531 silly audit   '@hapi/boom': [ '9.1.4' ],
+531 silly audit   '@whiskeysockets/baileys-core': [ '0.6.0' ],
+531 silly audit   'async-mutex': [ '0.5.0' ],
+531 silly audit   libsignal: [ '7.0.0' ],
+531 silly audit   long: [ '5.3.2' ],
+531 silly audit   'lru-cache': [ '11.5.4' ],
+531 silly audit   'music-metadata': [ '11.16.1' ],
+531 silly audit   'p-queue': [ '9.3.5' ],
+531 silly audit   protobufjs: [ '7.6.6' ],
+531 silly audit   protococktail: [ '1.1029496320.1' ],
+531 silly audit   ws: [ '8.23.1' ],
+531 silly audit   cacheable: [ '2.5.0' ],
+531 silly audit   hookified: [ '1.15.1', '2.2.0' ],
+531 silly audit   keyv: [ '5.6.0' ],
+531 silly audit   '@hapi/hoek': [ '9.3.0' ],
+531 silly audit   tslib: [ '2.9.1' ],
+531 silly audit   '@cacheable/memory': [ '2.2.0' ],
+531 silly audit   '@cacheable/utils': [ '2.5.0' ],
+531 silly audit   qified: [ '0.10.1' ],
+531 silly audit   '@keyv/bigmap': [ '1.3.1' ],
+531 silly audit   hashery: [ '1.5.1' ],
+531 silly audit   '@keyv/serialize': [ '1.1.1' ],
+531 silly audit   '@borewit/text-codec': [ '0.2.3' ],
+531 silly audit   '@tokenizer/token': [ '0.3.0' ],
+531 silly audit   'content-type': [ '2.1.0' ],
+531 silly audit   debug: [ '4.4.3' ],
+531 silly audit   'file-type': [ '21.3.4' ],
+531 silly audit   'media-typer': [ '2.0.0' ],
+531 silly audit   strtok3: [ '10.8.0' ],
+531 silly audit   'token-types': [ '6.2.0' ],
+531 silly audit   'uint8array-extras': [ '1.6.0' ],
+531 silly audit   'win-guid': [ '0.2.1' ],
+531 silly audit   ms: [ '2.1.3' ],
+531 silly audit   '@tokenizer/inflate': [ '0.4.1' ],
+531 silly audit   eventemitter3: [ '5.0.4' ],
+531 silly audit   'p-timeout': [ '7.0.2' ],
+531 silly audit   '@pinojs/redact': [ '0.4.0' ],
+531 silly audit   'atomic-sleep': [ '1.0.0' ],
+531 silly audit   'on-exit-leak-free': [ '2.1.2' ],
+531 silly audit   'pino-abstract-transport': [ '3.0.0', '2.0.0' ],
+531 silly audit   'pino-std-serializers': [ '7.1.0' ],
+531 silly audit   'process-warning': [ '5.1.1' ],
+531 silly audit   'quick-format-unescaped': [ '4.0.4' ],
+531 silly audit   'real-require': [ '1.0.0', '0.2.0' ],
+531 silly audit   'safe-stable-stringify': [ '2.5.0' ],
+531 silly audit   'sonic-boom': [ '4.2.1' ],
+531 silly audit   'thread-stream': [ '4.2.1', '3.2.0' ],
+531 silly audit   split2: [ '4.2.0' ],
+531 silly audit   '@protobufjs/aspromise': [ '1.1.2' ],
+531 silly audit   '@protobufjs/base64': [ '1.1.2' ],
+531 silly audit   '@protobufjs/codegen': [ '2.0.5' ],
+531 silly audit   '@protobufjs/eventemitter': [ '1.1.1' ],
+531 silly audit   '@protobufjs/fetch': [ '1.1.1' ],
+531 silly audit   '@protobufjs/float': [ '1.0.2' ],
+531 silly audit   '@protobufjs/path': [ '1.1.2' ],
+531 silly audit   '@protobufjs/pool': [ '1.1.0' ],
+531 silly audit   '@protobufjs/utf8': [ '1.1.2' ],
+531 silly audit   '@types/node': [ '26.6.11' ],
+531 silly audit   'undici-types': [ '8.9.0' ],
+531 silly audit   '@img/colour': [ '1.1.0' ],
+531 silly audit   '@img/sharp-darwin-arm64': [ '0.35.6' ],
+531 silly audit   '@img/sharp-darwin-x64': [ '0.35.6' ],
+531 silly audit   '@img/sharp-freebsd-wasm32': [ '0.35.6' ],
+531 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.3.5' ],
+531 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.3.5' ],
+531 silly audit   '@img/sharp-libvips-linux-arm': [ '1.3.5' ],
+531 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.3.5' ],
+531 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.3.5' ],
+531 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.3.5' ],
+531 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.3.5' ],
+531 silly audit   '@img/sharp-libvips-linux-x64': [ '1.3.5' ],
+531 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.3.5' ],
+531 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.3.5' ],
+531 silly audit   '@img/sharp-linux-arm': [ '0.35.6' ],
+531 silly audit   '@img/sharp-linux-arm64': [ '0.35.6' ],
+531 silly audit   '@img/sharp-linux-ppc64': [ '0.35.6' ],
+531 silly audit   '@img/sharp-linux-riscv64': [ '0.35.6' ],
+531 silly audit   '@img/sharp-linux-s390x': [ '0.35.6' ],
+531 silly audit   '@img/sharp-linux-x64': [ '0.35.6' ],
+531 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.35.6' ],
+531 silly audit   '@img/sharp-linuxmusl-x64': [ '0.35.6' ],
+531 silly audit   '@img/sharp-webcontainers-wasm32': [ '0.35.6' ],
+531 silly audit   '@img/sharp-win32-arm64': [ '0.35.6' ],
+531 silly audit   '@img/sharp-win32-ia32': [ '0.35.6' ],
+531 silly audit   '@img/sharp-win32-x64': [ '0.35.6' ],
+531 silly audit   'detect-libc': [ '2.1.2' ],
+531 silly audit   semver: [ '7.8.6' ],
+531 silly audit   '@img/sharp-wasm32': [ '0.35.6' ],
+531 silly audit   '@emnapi/runtime': [ '1.11.3' ],
+531 silly audit   ieee754: [ '1.2.1' ]
+531 silly audit }
+532 http cache detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 0ms (cache hit)
+533 http cache ieee754@https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz 0ms (cache hit)
+534 http cache @img/colour@https://registry.npmjs.org/@img/colour/-/colour-1.1.0.tgz 0ms (cache hit)
+535 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-8.9.0.tgz 0ms (cache hit)
+536 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-26.6.11.tgz 0ms (cache hit)
+537 http cache @protobufjs/utf8@https://registry.npmjs.org/@protobufjs/utf8/-/utf8-1.1.2.tgz 0ms (cache hit)
+538 http cache @protobufjs/pool@https://registry.npmjs.org/@protobufjs/pool/-/pool-1.1.0.tgz 0ms (cache hit)
+539 http cache semver@https://registry.npmjs.org/semver/-/semver-7.8.6.tgz 0ms (cache hit)
+540 http cache @protobufjs/path@https://registry.npmjs.org/@protobufjs/path/-/path-1.1.2.tgz 0ms (cache hit)
+541 http cache @protobufjs/float@https://registry.npmjs.org/@protobufjs/float/-/float-1.0.2.tgz 0ms (cache hit)
+542 http cache @protobufjs/fetch@https://registry.npmjs.org/@protobufjs/fetch/-/fetch-1.1.1.tgz 0ms (cache hit)
+543 http cache @protobufjs/base64@https://registry.npmjs.org/@protobufjs/base64/-/base64-1.1.2.tgz 0ms (cache hit)
+544 http cache @protobufjs/aspromise@https://registry.npmjs.org/@protobufjs/aspromise/-/aspromise-1.1.2.tgz 1ms (cache hit)
+545 http cache split2@https://registry.npmjs.org/split2/-/split2-4.2.0.tgz 0ms (cache hit)
+546 http cache thread-stream@https://registry.npmjs.org/thread-stream/-/thread-stream-4.2.1.tgz 0ms (cache hit)
+547 http cache sonic-boom@https://registry.npmjs.org/sonic-boom/-/sonic-boom-4.2.1.tgz 0ms (cache hit)
+548 http cache safe-stable-stringify@https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz 0ms (cache hit)
+549 http cache @protobufjs/eventemitter@https://registry.npmjs.org/@protobufjs/eventemitter/-/eventemitter-1.1.1.tgz 0ms (cache hit)
+550 http cache real-require@https://registry.npmjs.org/real-require/-/real-require-1.0.0.tgz 0ms (cache hit)
+551 http cache quick-format-unescaped@https://registry.npmjs.org/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz 0ms (cache hit)
+552 http cache process-warning@https://registry.npmjs.org/process-warning/-/process-warning-5.1.1.tgz 0ms (cache hit)
+553 http cache pino-std-serializers@https://registry.npmjs.org/pino-std-serializers/-/pino-std-serializers-7.1.0.tgz 0ms (cache hit)
+554 http cache pino-abstract-transport@https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-3.0.0.tgz 0ms (cache hit)
+555 http cache on-exit-leak-free@https://registry.npmjs.org/on-exit-leak-free/-/on-exit-leak-free-2.1.2.tgz 0ms (cache hit)
+556 http cache @pinojs/redact@https://registry.npmjs.org/@pinojs/redact/-/redact-0.4.0.tgz 0ms (cache hit)
+557 http cache atomic-sleep@https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz 0ms (cache hit)
+558 http cache p-timeout@https://registry.npmjs.org/p-timeout/-/p-timeout-7.0.2.tgz 0ms (cache hit)
+559 http cache eventemitter3@https://registry.npmjs.org/eventemitter3/-/eventemitter3-5.0.4.tgz 0ms (cache hit)
+560 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+561 http cache win-guid@https://registry.npmjs.org/win-guid/-/win-guid-0.2.1.tgz 0ms (cache hit)
+562 http cache uint8array-extras@https://registry.npmjs.org/uint8array-extras/-/uint8array-extras-1.6.0.tgz 0ms (cache hit)
+563 http cache token-types@https://registry.npmjs.org/token-types/-/token-types-6.2.0.tgz 0ms (cache hit)
+564 http cache @tokenizer/inflate@https://registry.npmjs.org/@tokenizer/inflate/-/inflate-0.4.1.tgz 0ms (cache hit)
+565 http cache strtok3@https://registry.npmjs.org/strtok3/-/strtok3-10.8.0.tgz 1ms (cache hit)
+566 http cache media-typer@https://registry.npmjs.org/media-typer/-/media-typer-2.0.0.tgz 0ms (cache hit)
+567 http cache file-type@https://registry.npmjs.org/file-type/-/file-type-21.3.4.tgz 0ms (cache hit)
+568 http cache debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+569 http cache content-type@https://registry.npmjs.org/content-type/-/content-type-2.1.0.tgz 0ms (cache hit)
+570 http cache @tokenizer/token@https://registry.npmjs.org/@tokenizer/token/-/token-0.3.0.tgz 0ms (cache hit)
+571 http cache @borewit/text-codec@https://registry.npmjs.org/@borewit/text-codec/-/text-codec-0.2.3.tgz 0ms (cache hit)
+572 http cache @keyv/serialize@https://registry.npmjs.org/@keyv/serialize/-/serialize-1.1.1.tgz 0ms (cache hit)
+573 http cache hashery@https://registry.npmjs.org/hashery/-/hashery-1.5.1.tgz 0ms (cache hit)
+574 http cache @keyv/bigmap@https://registry.npmjs.org/@keyv/bigmap/-/bigmap-1.3.1.tgz 0ms (cache hit)
+575 http cache qified@https://registry.npmjs.org/qified/-/qified-0.10.1.tgz 1ms (cache hit)
+576 http cache @cacheable/utils@https://registry.npmjs.org/@cacheable/utils/-/utils-2.5.0.tgz 0ms (cache hit)
+577 http cache @cacheable/memory@https://registry.npmjs.org/@cacheable/memory/-/memory-2.2.0.tgz 0ms (cache hit)
+578 http cache tslib@https://registry.npmjs.org/tslib/-/tslib-2.9.1.tgz 0ms (cache hit)
+579 http cache @hapi/hoek@https://registry.npmjs.org/@hapi/hoek/-/hoek-9.3.0.tgz 0ms (cache hit)
+580 http cache keyv@https://registry.npmjs.org/keyv/-/keyv-5.6.0.tgz 0ms (cache hit)
+581 http cache hookified@https://registry.npmjs.org/hookified/-/hookified-1.15.1.tgz 0ms (cache hit)
+582 http cache cacheable@https://registry.npmjs.org/cacheable/-/cacheable-2.5.0.tgz 0ms (cache hit)
+583 http cache ws@https://registry.npmjs.org/ws/-/ws-8.23.1.tgz 0ms (cache hit)
+584 http cache protococktail@https://registry.npmjs.org/protococktail/-/protococktail-1.1029496320.1.tgz 0ms (cache hit)
+585 http cache protobufjs@https://registry.npmjs.org/protobufjs/-/protobufjs-7.6.6.tgz 0ms (cache hit)
+586 http cache p-queue@https://registry.npmjs.org/p-queue/-/p-queue-9.3.5.tgz 0ms (cache hit)
+587 http cache music-metadata@https://registry.npmjs.org/music-metadata/-/music-metadata-11.16.1.tgz 0ms (cache hit)
+588 http cache lru-cache@https://registry.npmjs.org/lru-cache/-/lru-cache-11.5.4.tgz 0ms (cache hit)
+589 http cache long@https://registry.npmjs.org/long/-/long-5.3.2.tgz 0ms (cache hit)
+590 http cache libsignal@https://registry.npmjs.org/libsignal/-/libsignal-7.0.0.tgz 0ms (cache hit)
+591 http cache async-mutex@https://registry.npmjs.org/async-mutex/-/async-mutex-0.5.0.tgz 1ms (cache hit)
+592 http cache @whiskeysockets/baileys-core@https://registry.npmjs.org/@whiskeysockets/baileys-core/-/baileys-core-0.6.0.tgz 0ms (cache hit)
+593 http cache @hapi/boom@https://registry.npmjs.org/@hapi/boom/-/boom-9.1.4.tgz 0ms (cache hit)
+594 http cache @cacheable/node-cache@https://registry.npmjs.org/@cacheable/node-cache/-/node-cache-1.7.6.tgz 0ms (cache hit)
+595 http cache pino@https://registry.npmjs.org/pino/-/pino-10.4.0.tgz 0ms (cache hit)
+596 http cache sharp@https://registry.npmjs.org/sharp/-/sharp-0.35.6.tgz 1ms (cache hit)
+597 http cache @whiskeysockets/baileys@https://registry.npmjs.org/@whiskeysockets/baileys/-/baileys-7.1.0.tgz 0ms (cache hit)
+598 http cache hookified@https://registry.npmjs.org/hookified/-/hookified-2.2.0.tgz 0ms (cache hit)
+599 http cache thread-stream@https://registry.npmjs.org/thread-stream/-/thread-stream-3.2.0.tgz 0ms (cache hit)
+600 http cache real-require@https://registry.npmjs.org/real-require/-/real-require-0.2.0.tgz 0ms (cache hit)
+601 http cache pino-abstract-transport@https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-2.0.0.tgz 0ms (cache hit)
+602 http cache pino@https://registry.npmjs.org/pino/-/pino-9.14.0.tgz 0ms (cache hit)
+603 http cache @protobufjs/codegen@https://registry.npmjs.org/@protobufjs/codegen/-/codegen-2.0.5.tgz 0ms (cache hit)
+604 silly tarball no local data for detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz. Extracting by manifest.
+605 silly tarball no local data for ieee754@https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz. Extracting by manifest.
+606 silly tarball no local data for @img/colour@https://registry.npmjs.org/@img/colour/-/colour-1.1.0.tgz. Extracting by manifest.
+607 silly tarball no local data for @protobufjs/utf8@https://registry.npmjs.org/@protobufjs/utf8/-/utf8-1.1.2.tgz. Extracting by manifest.
+608 silly tarball no local data for @protobufjs/pool@https://registry.npmjs.org/@protobufjs/pool/-/pool-1.1.0.tgz. Extracting by manifest.
+609 silly tarball no local data for @protobufjs/path@https://registry.npmjs.org/@protobufjs/path/-/path-1.1.2.tgz. Extracting by manifest.
+610 silly tarball no local data for @protobufjs/float@https://registry.npmjs.org/@protobufjs/float/-/float-1.0.2.tgz. Extracting by manifest.
+611 silly tarball no local data for @protobufjs/fetch@https://registry.npmjs.org/@protobufjs/fetch/-/fetch-1.1.1.tgz. Extracting by manifest.
+612 silly tarball no local data for @protobufjs/base64@https://registry.npmjs.org/@protobufjs/base64/-/base64-1.1.2.tgz. Extracting by manifest.
+613 silly tarball no local data for @protobufjs/aspromise@https://registry.npmjs.org/@protobufjs/aspromise/-/aspromise-1.1.2.tgz. Extracting by manifest.
+614 silly tarball no local data for thread-stream@https://registry.npmjs.org/thread-stream/-/thread-stream-4.2.1.tgz. Extracting by manifest.
+615 silly tarball no local data for sonic-boom@https://registry.npmjs.org/sonic-boom/-/sonic-boom-4.2.1.tgz. Extracting by manifest.
+616 silly tarball no local data for safe-stable-stringify@https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz. Extracting by manifest.
+617 silly tarball no local data for @protobufjs/eventemitter@https://registry.npmjs.org/@protobufjs/eventemitter/-/eventemitter-1.1.1.tgz. Extracting by manifest.
+618 silly tarball no local data for real-require@https://registry.npmjs.org/real-require/-/real-require-1.0.0.tgz. Extracting by manifest.
+619 silly tarball no local data for quick-format-unescaped@https://registry.npmjs.org/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz. Extracting by manifest.
+620 silly tarball no local data for process-warning@https://registry.npmjs.org/process-warning/-/process-warning-5.1.1.tgz. Extracting by manifest.
+621 silly tarball no local data for pino-std-serializers@https://registry.npmjs.org/pino-std-serializers/-/pino-std-serializers-7.1.0.tgz. Extracting by manifest.
+622 silly tarball no local data for pino-abstract-transport@https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-3.0.0.tgz. Extracting by manifest.
+623 silly tarball no local data for on-exit-leak-free@https://registry.npmjs.org/on-exit-leak-free/-/on-exit-leak-free-2.1.2.tgz. Extracting by manifest.
+624 silly tarball no local data for atomic-sleep@https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz. Extracting by manifest.
+625 silly tarball no local data for p-timeout@https://registry.npmjs.org/p-timeout/-/p-timeout-7.0.2.tgz. Extracting by manifest.
+626 silly tarball no local data for eventemitter3@https://registry.npmjs.org/eventemitter3/-/eventemitter3-5.0.4.tgz. Extracting by manifest.
+627 silly tarball no local data for win-guid@https://registry.npmjs.org/win-guid/-/win-guid-0.2.1.tgz. Extracting by manifest.
+628 silly tarball no local data for uint8array-extras@https://registry.npmjs.org/uint8array-extras/-/uint8array-extras-1.6.0.tgz. Extracting by manifest.
+629 silly tarball no local data for token-types@https://registry.npmjs.org/token-types/-/token-types-6.2.0.tgz. Extracting by manifest.
+630 silly tarball no local data for @tokenizer/inflate@https://registry.npmjs.org/@tokenizer/inflate/-/inflate-0.4.1.tgz. Extracting by manifest.
+631 silly tarball no local data for @pinojs/redact@https://registry.npmjs.org/@pinojs/redact/-/redact-0.4.0.tgz. Extracting by manifest.
+632 silly tarball no local data for strtok3@https://registry.npmjs.org/strtok3/-/strtok3-10.8.0.tgz. Extracting by manifest.
+633 silly tarball no local data for media-typer@https://registry.npmjs.org/media-typer/-/media-typer-2.0.0.tgz. Extracting by manifest.
+634 silly tarball no local data for file-type@https://registry.npmjs.org/file-type/-/file-type-21.3.4.tgz. Extracting by manifest.
+635 silly tarball no local data for content-type@https://registry.npmjs.org/content-type/-/content-type-2.1.0.tgz. Extracting by manifest.
+636 silly tarball no local data for @tokenizer/token@https://registry.npmjs.org/@tokenizer/token/-/token-0.3.0.tgz. Extracting by manifest.
+637 silly tarball no local data for @borewit/text-codec@https://registry.npmjs.org/@borewit/text-codec/-/text-codec-0.2.3.tgz. Extracting by manifest.
+638 silly tarball no local data for @hapi/hoek@https://registry.npmjs.org/@hapi/hoek/-/hoek-9.3.0.tgz. Extracting by manifest.
+639 silly tarball no local data for ws@https://registry.npmjs.org/ws/-/ws-8.23.1.tgz. Extracting by manifest.
+640 silly tarball no local data for protococktail@https://registry.npmjs.org/protococktail/-/protococktail-1.1029496320.1.tgz. Extracting by manifest.
+641 silly tarball no local data for protobufjs@https://registry.npmjs.org/protobufjs/-/protobufjs-7.6.6.tgz. Extracting by manifest.
+642 silly tarball no local data for p-queue@https://registry.npmjs.org/p-queue/-/p-queue-9.3.5.tgz. Extracting by manifest.
+643 silly tarball no local data for music-metadata@https://registry.npmjs.org/music-metadata/-/music-metadata-11.16.1.tgz. Extracting by manifest.
+644 silly tarball no local data for lru-cache@https://registry.npmjs.org/lru-cache/-/lru-cache-11.5.4.tgz. Extracting by manifest.
+645 silly tarball no local data for long@https://registry.npmjs.org/long/-/long-5.3.2.tgz. Extracting by manifest.
+646 silly tarball no local data for libsignal@https://registry.npmjs.org/libsignal/-/libsignal-7.0.0.tgz. Extracting by manifest.
+647 silly tarball no local data for async-mutex@https://registry.npmjs.org/async-mutex/-/async-mutex-0.5.0.tgz. Extracting by manifest.
+648 silly tarball no local data for @whiskeysockets/baileys-core@https://registry.npmjs.org/@whiskeysockets/baileys-core/-/baileys-core-0.6.0.tgz. Extracting by manifest.
+649 silly tarball no local data for @hapi/boom@https://registry.npmjs.org/@hapi/boom/-/boom-9.1.4.tgz. Extracting by manifest.
+650 silly tarball no local data for @cacheable/node-cache@https://registry.npmjs.org/@cacheable/node-cache/-/node-cache-1.7.6.tgz. Extracting by manifest.
+651 silly tarball no local data for pino@https://registry.npmjs.org/pino/-/pino-10.4.0.tgz. Extracting by manifest.
+652 silly tarball no local data for sharp@https://registry.npmjs.org/sharp/-/sharp-0.35.6.tgz. Extracting by manifest.
+653 silly tarball no local data for @whiskeysockets/baileys@https://registry.npmjs.org/@whiskeysockets/baileys/-/baileys-7.1.0.tgz. Extracting by manifest.
+654 silly tarball no local data for thread-stream@https://registry.npmjs.org/thread-stream/-/thread-stream-3.2.0.tgz. Extracting by manifest.
+655 silly tarball no local data for real-require@https://registry.npmjs.org/real-require/-/real-require-0.2.0.tgz. Extracting by manifest.
+656 silly tarball no local data for pino-abstract-transport@https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-2.0.0.tgz. Extracting by manifest.
+657 silly tarball no local data for pino@https://registry.npmjs.org/pino/-/pino-9.14.0.tgz. Extracting by manifest.
+658 silly tarball no local data for @protobufjs/codegen@https://registry.npmjs.org/@protobufjs/codegen/-/codegen-2.0.5.tgz. Extracting by manifest.
+659 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 523ms
+660 silly audit report {}
+661 http fetch GET 200 https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz 1002ms (cache miss)
+662 http fetch GET 200 https://registry.npmjs.org/@protobufjs/utf8/-/utf8-1.1.2.tgz 1002ms (cache miss)
+663 http fetch GET 200 https://registry.npmjs.org/@img/colour/-/colour-1.1.0.tgz 1021ms (cache miss)
+664 http fetch GET 200 https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 1027ms (cache miss)
+665 http fetch GET 200 https://registry.npmjs.org/quick-format-unescaped/-/quick-format-unescaped-4.0.4.tgz 1001ms (cache miss)
+666 http fetch GET 200 https://registry.npmjs.org/real-require/-/real-require-1.0.0.tgz 1003ms (cache miss)
+667 http fetch GET 200 https://registry.npmjs.org/process-warning/-/process-warning-5.1.1.tgz 1015ms (cache miss)
+668 http fetch GET 200 https://registry.npmjs.org/pino-std-serializers/-/pino-std-serializers-7.1.0.tgz 1015ms (cache miss)
+669 http fetch GET 200 https://registry.npmjs.org/p-timeout/-/p-timeout-7.0.2.tgz 1024ms (cache miss)
+670 http fetch GET 200 https://registry.npmjs.org/on-exit-leak-free/-/on-exit-leak-free-2.1.2.tgz 1028ms (cache miss)
+671 http fetch GET 200 https://registry.npmjs.org/atomic-sleep/-/atomic-sleep-1.0.0.tgz 1028ms (cache miss)
+672 http fetch GET 200 https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-3.0.0.tgz 1046ms (cache miss)
+673 http fetch GET 200 https://registry.npmjs.org/win-guid/-/win-guid-0.2.1.tgz 1041ms (cache miss)
+674 http fetch GET 200 https://registry.npmjs.org/@protobufjs/path/-/path-1.1.2.tgz 1086ms (cache miss)
+675 http fetch GET 200 https://registry.npmjs.org/@protobufjs/float/-/float-1.0.2.tgz 1085ms (cache miss)
+676 http fetch GET 200 https://registry.npmjs.org/@protobufjs/fetch/-/fetch-1.1.1.tgz 1084ms (cache miss)
+677 http fetch GET 200 https://registry.npmjs.org/uint8array-extras/-/uint8array-extras-1.6.0.tgz 1071ms (cache miss)
+678 http fetch GET 200 https://registry.npmjs.org/eventemitter3/-/eventemitter3-5.0.4.tgz 1076ms (cache miss)
+679 http fetch GET 200 https://registry.npmjs.org/media-typer/-/media-typer-2.0.0.tgz 1066ms (cache miss)
+680 http fetch GET 200 https://registry.npmjs.org/@protobufjs/pool/-/pool-1.1.0.tgz 1118ms (cache miss)
+681 http fetch GET 200 https://registry.npmjs.org/token-types/-/token-types-6.2.0.tgz 1083ms (cache miss)
+682 http fetch GET 200 https://registry.npmjs.org/@tokenizer/token/-/token-0.3.0.tgz 1076ms (cache miss)
+683 http fetch GET 200 https://registry.npmjs.org/@protobufjs/base64/-/base64-1.1.2.tgz 1115ms (cache miss)
+684 http fetch GET 200 https://registry.npmjs.org/@protobufjs/aspromise/-/aspromise-1.1.2.tgz 1123ms (cache miss)
+685 http fetch GET 200 https://registry.npmjs.org/safe-stable-stringify/-/safe-stable-stringify-2.5.0.tgz 1118ms (cache miss)
+686 http fetch GET 200 https://registry.npmjs.org/content-type/-/content-type-2.1.0.tgz 1090ms (cache miss)
+687 http fetch GET 200 https://registry.npmjs.org/@protobufjs/eventemitter/-/eventemitter-1.1.1.tgz 1120ms (cache miss)
+688 http fetch GET 200 https://registry.npmjs.org/@tokenizer/inflate/-/inflate-0.4.1.tgz 1116ms (cache miss)
+689 http fetch GET 200 https://registry.npmjs.org/@cacheable/node-cache/-/node-cache-1.7.6.tgz 1085ms (cache miss)
+690 http fetch GET 200 https://registry.npmjs.org/file-type/-/file-type-21.3.4.tgz 1116ms (cache miss)
+691 http fetch GET 200 https://registry.npmjs.org/@hapi/hoek/-/hoek-9.3.0.tgz 1127ms (cache miss)
+692 http fetch GET 200 https://registry.npmjs.org/@borewit/text-codec/-/text-codec-0.2.3.tgz 1138ms (cache miss)
+693 http fetch GET 200 https://registry.npmjs.org/real-require/-/real-require-0.2.0.tgz 1110ms (cache miss)
+694 http fetch GET 200 https://registry.npmjs.org/pino-abstract-transport/-/pino-abstract-transport-2.0.0.tgz 1110ms (cache miss)
+695 http fetch GET 200 https://registry.npmjs.org/@protobufjs/codegen/-/codegen-2.0.5.tgz 1109ms (cache miss)
+696 http fetch GET 200 https://registry.npmjs.org/@hapi/boom/-/boom-9.1.4.tgz 1129ms (cache miss)
+697 http fetch GET 200 https://registry.npmjs.org/long/-/long-5.3.2.tgz 1170ms (cache miss)
+698 http fetch GET 200 https://registry.npmjs.org/p-queue/-/p-queue-9.3.5.tgz 1223ms (cache miss)
+699 http fetch GET 200 https://registry.npmjs.org/@pinojs/redact/-/redact-0.4.0.tgz 1281ms (cache miss)
+700 http fetch GET 200 https://registry.npmjs.org/ws/-/ws-8.23.1.tgz 1301ms (cache miss)
+701 http fetch GET 200 https://registry.npmjs.org/sonic-boom/-/sonic-boom-4.2.1.tgz 1360ms (cache miss)
+702 http fetch GET 200 https://registry.npmjs.org/async-mutex/-/async-mutex-0.5.0.tgz 1357ms (cache miss)
+703 http fetch GET 200 https://registry.npmjs.org/thread-stream/-/thread-stream-3.2.0.tgz 1610ms (cache miss)
+704 http fetch GET 200 https://registry.npmjs.org/strtok3/-/strtok3-10.8.0.tgz 1688ms (cache miss)
+705 http fetch GET 200 https://registry.npmjs.org/sharp/-/sharp-0.35.6.tgz 1725ms (cache miss)
+706 http fetch GET 200 https://registry.npmjs.org/thread-stream/-/thread-stream-4.2.1.tgz 1791ms (cache miss)
+707 http fetch GET 200 https://registry.npmjs.org/@whiskeysockets/baileys-core/-/baileys-core-0.6.0.tgz 1799ms (cache miss)
+708 http fetch GET 200 https://registry.npmjs.org/libsignal/-/libsignal-7.0.0.tgz 1874ms (cache miss)
+709 http fetch GET 200 https://registry.npmjs.org/protobufjs/-/protobufjs-7.6.6.tgz 2086ms (cache miss)
+710 http fetch GET 200 https://registry.npmjs.org/protococktail/-/protococktail-1.1029496320.1.tgz 2255ms (cache miss)
+711 http fetch GET 200 https://registry.npmjs.org/pino/-/pino-9.14.0.tgz 2421ms (cache miss)
+712 http fetch GET 200 https://registry.npmjs.org/pino/-/pino-10.4.0.tgz 2432ms (cache miss)
+713 http fetch GET 200 https://registry.npmjs.org/lru-cache/-/lru-cache-11.5.4.tgz 2476ms (cache miss)
+714 http fetch GET 200 https://registry.npmjs.org/music-metadata/-/music-metadata-11.16.1.tgz 2488ms (cache miss)
+715 http fetch GET 200 https://registry.npmjs.org/@whiskeysockets/baileys/-/baileys-7.1.0.tgz 2811ms (cache miss)
+716 silly ADD node_modules/ieee754
+717 silly ADD node_modules/semver
+718 silly ADD node_modules/detect-libc
+719 silly ADD node_modules/@img/colour
+720 silly ADD node_modules/undici-types
+721 silly ADD node_modules/@types/node
+722 silly ADD node_modules/@protobufjs/utf8
+723 silly ADD node_modules/@protobufjs/pool
+724 silly ADD node_modules/@protobufjs/path
+725 silly ADD node_modules/@protobufjs/float
+726 silly ADD node_modules/@protobufjs/fetch
+727 silly ADD node_modules/@protobufjs/eventemitter
+728 silly ADD node_modules/@protobufjs/codegen
+729 silly ADD node_modules/@protobufjs/base64
+730 silly ADD node_modules/@protobufjs/aspromise
+731 silly ADD node_modules/split2
+732 silly ADD node_modules/thread-stream
+733 silly ADD node_modules/sonic-boom
+734 silly ADD node_modules/safe-stable-stringify
+735 silly ADD node_modules/real-require
+736 silly ADD node_modules/quick-format-unescaped
+737 silly ADD node_modules/process-warning
+738 silly ADD node_modules/pino-std-serializers
+739 silly ADD node_modules/pino-abstract-transport
+740 silly ADD node_modules/on-exit-leak-free
+741 silly ADD node_modules/atomic-sleep
+742 silly ADD node_modules/@pinojs/redact
+743 silly ADD node_modules/p-timeout
+744 silly ADD node_modules/eventemitter3
+745 silly ADD node_modules/@tokenizer/inflate
+746 silly ADD node_modules/ms
+747 silly ADD node_modules/win-guid
+748 silly ADD node_modules/uint8array-extras
+749 silly ADD node_modules/token-types
+750 silly ADD node_modules/strtok3
+751 silly ADD node_modules/media-typer
+752 silly ADD node_modules/file-type
+753 silly ADD node_modules/debug
+754 silly ADD node_modules/content-type
+755 silly ADD node_modules/@tokenizer/token
+756 silly ADD node_modules/@borewit/text-codec
+757 silly ADD node_modules/@keyv/serialize
+758 silly ADD node_modules/hashery
+759 silly ADD node_modules/@keyv/bigmap
+760 silly ADD node_modules/qified
+761 silly ADD node_modules/qified/node_modules/hookified
+762 silly ADD node_modules/@cacheable/utils
+763 silly ADD node_modules/@cacheable/memory
+764 silly ADD node_modules/tslib
+765 silly ADD node_modules/@hapi/hoek
+766 silly ADD node_modules/keyv
+767 silly ADD node_modules/hookified
+768 silly ADD node_modules/cacheable
+769 silly ADD node_modules/ws
+770 silly ADD node_modules/protococktail
+771 silly ADD node_modules/protobufjs
+772 silly ADD node_modules/p-queue
+773 silly ADD node_modules/music-metadata
+774 silly ADD node_modules/lru-cache
+775 silly ADD node_modules/long
+776 silly ADD node_modules/libsignal
+777 silly ADD node_modules/async-mutex
+778 silly ADD node_modules/@whiskeysockets/baileys-core
+779 silly ADD node_modules/@hapi/boom
+780 silly ADD node_modules/@cacheable/node-cache
+781 silly ADD node_modules/pino
+782 silly ADD node_modules/sharp
+783 silly ADD node_modules/@whiskeysockets/baileys
+784 silly ADD node_modules/@whiskeysockets/baileys/node_modules/thread-stream
+785 silly ADD node_modules/@whiskeysockets/baileys/node_modules/real-require
+786 silly ADD node_modules/@whiskeysockets/baileys/node_modules/pino-abstract-transport
+787 silly ADD node_modules/@whiskeysockets/baileys/node_modules/pino
+788 warn install-scripts 2 packages had install scripts blocked because they are not covered by allowScripts:
+788 warn install-scripts   @whiskeysockets/baileys@7.1.0 (preinstall: node ./engine-requirements.js)
+788 warn install-scripts   protobufjs@7.6.6 (postinstall: node scripts/postinstall)
+788 warn install-scripts
+788 warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+789 verbose cwd /data/data/com.termux/files/home/botwa
+790 verbose os Linux 5.10.252-android12-9-00009-gf960ed27302b-ab15212796
+791 verbose node v26.14.0
+792 verbose npm  v12.2.3
+793 verbose exit 0
+794 info ok

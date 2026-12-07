@@ -1,0 +1,57 @@
+import makeWASocket, { useMultiFileAuthState, DisconnectReason, fetchLatestBaileysVersion } from '@whiskeysockets/baileys'
+import pino from 'pino'
+
+const KEY = process.env.GEMINI_KEY
+const NUMERO = process.env.NUMERO
+const MODELO = 'gemini-3.5-flash-lite'
+const SISTEMA = (await import('fs')).readFileSync(new URL('./personalidad.txt', import.meta.url), 'utf8')
+
+async function preguntar(texto) {
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODELO}:generateContent`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'x-goog-api-key': KEY },
+    body: JSON.stringify({
+      system_instruction: { parts: [{ text: SISTEMA }] },
+      contents: [{ role: 'user', parts: [{ text: texto }] }]
+    })
+  })
+  const j = await r.json()
+  return j.candidates?.[0]?.content?.parts?.[0]?.text ?? 'Ahora no puedo responder.'
+}
+
+async function iniciar() {
+  const { state, saveCreds } = await useMultiFileAuthState('sesion')
+  let version
+  try { ({ version } = await fetchLatestBaileysVersion()) } catch {}
+  const sock = makeWASocket({
+    auth: state,
+    version,
+    browser: ['Ubuntu', 'Chrome', '22.04.4'],
+    logger: pino({ level: 'silent' })
+  })
+
+  let pedido = false
+  sock.ev.on('creds.update', saveCreds)
+  sock.ev.on('connection.update', async ({ connection, lastDisconnect, qr }) => {
+    if (qr && !sock.authState.creds.registered && !pedido) {
+      pedido = true
+      try { console.log('Código:', await sock.requestPairingCode(NUMERO)) }
+      catch (e) { console.log('Error pidiendo código:', e.message) }
+    }
+    if (connection === 'open') console.log('Conectado')
+    if (connection === 'close') {
+      const c = lastDisconnect?.error?.output?.statusCode
+      console.log('Cerrada, código', c)
+      if (c !== DisconnectReason.loggedOut) setTimeout(iniciar, 3000)
+    }
+  })
+  sock.ev.on('messages.upsert', async ({ messages }) => {
+    const m = messages[0]
+    if (!m.message || m.key.fromMe || m.key.remoteJid.endsWith('@g.us')) return
+    const texto = m.message.conversation || m.message.extendedTextMessage?.text
+    if (!texto) return
+    try { const j = m.key.remoteJid; await sock.readMessages([m.key]); await sock.sendPresenceUpdate('composing', j); const [r] = await Promise.all([preguntar(texto), new Promise(x => setTimeout(x, 5000))]); await sock.sendPresenceUpdate('paused', j); await sock.sendMessage(j, { text: r }) }
+    catch (e) { console.log('Error:', e.message) }
+  })
+}
+iniciar()

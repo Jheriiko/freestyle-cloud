@@ -1,0 +1,41 @@
+jar y /sdcard/Download/WindOfSoltia-v1.0.jad
+
+REGLAS DE EJECUCIÓN AUTÓNOMA:
+- Trabaja de forma completamente autónoma en ~/wind-of-soltia-apk sin detenerte a pedir confirmaciones.
+- Todo el texto del juego, menús, diálogos, misiones, armas, ítems y mensajes deben estar en español.
+- No uses librerías externas pesadas que fallen; construye motores propios con gráficos pixel-art procedurales detallados (tiles de terreno, árboles, casas, ruinas, mazmorras, sprites animados de 4 direcciones para héroes, NPCs, monstruos y jefes, partículas de magia y daño flotante).
+
+ESPECIFICACIONES FIELES A "HEROES LORE: WIND OF SOLTIA" (APLICAN A AMBAS VERSIONES):
+1. AMBIENTACIÓN Y TRAMA:
+   - Mundo de Soltia: tras la caída de los antiguos guardianes y el desequilibrio de los vientos elementales, el reino está invadido por monstruos corruptos y el ejército oscuro busca despertar el sello ancestral.
+   - Historia estructurada en 4 capítulos jugables completos con misiones principales y secundarias, diálogos con NPCs en aldeas, tabernas, herrerías y templos, y jefes finales de capítulo.
+
+2. SELECCIÓN DE 3 GUERREROS JUGABLES (CON ESTILOS Y HABILIDADES PROPIAS):
+   - Guerrero de Espada y Escudo (equilibrado, alta defensa, cortes en arco, embestida y aura protectora).
+   - Lancero / Caballero del Viento (gran alcance frontal, estocadas rápidas, torbellino aéreo y velocidad).
+   - Espadachín Místico / Elemental (ataques medios con daño mágico elemental, ondas de choque y explosiones rúnicas).
+   - Estadísticas completas: Nivel, EXP, HP, MP, ATK, DEF, AGI, CRIT y puntos asignables al subir de nivel.
+
+3. SISTEMA DE GUARDIANES ELEMENTALES (MECÁNICA ICÓNICA DEL JUEGO):
+   - 4 Guardianes equipables y evolucionables: Fuego (Ignis), Agua/Hielo (Undine), Viento (Sylph) y Tierra (Gnome).
+   - Cada Guardián altera el elemento del arma, otorga habilidades activas con enfriamiento y gasto de MP, tiene su propia sincronización/nivel y desata un ataque definitivo en pantalla completa al llenarse la barra de furia.
+
+4. FORJA, MINERÍA, ARTESANÍA E INVENTARIO COMPLETO:
+   - Recolección de minerales, gemas elementales y materiales de monstruos.
+   - Herrería/Forja: fabricar y mejorar espadas, lanzas, armaduras, cascos, botas y anillos (+1 hasta +9) con impacto real en estadísticas y efecto visual en el arma.
+   - Pociones de HP/MP, antídotos, pergaminos de teletransporte y guardado persistente (localStorage en APK / RecordStore RMS en J2ME).
+
+5. MAPA INTERCONECTADO Y MAZMORRAS:
+   - Aldea Soltia / Puerto Viento (Herrero, Tienda de Pociones, Anciano, Tablón de Encargos), Bosque de los Susurros, Llanuras del Viento, Ruinas Antiguas, Caverna Volcánica y Fortaleza del Sello Oscuro, con cofres ocultos, enemigos con IA y jefes con patrones telegrafiados.
+
+6. MODOS DE JUEGO:
+   - Modo "Aventura Clásica" y modo "Héroe Veterano (Trucos activables: Oro infinito, Daño x5, MP infinito, Subir de nivel)".
+
+DETALLES TÉCNICOS OBLIGATORIOS PARA LA VERSIÓN ANDROID (.APK):
+- HTML5 Canvas en orientación horizontal (landscape) + Web Audio API chiptune + controles táctiles ergonómicos.
+- Proyecto Capacitor en ~/wind-of-soltia-apk (appId: "com.soltia.heroeslore", appName: "Wind of Soltia", webDir: "www").
+
+DETALLES TÉCNICOS OBLIGATORIOS PARA LA VERSIÓN J2ME (.JAR / .JAD):
+- Crea el subproyecto ~/wind-of-soltia-apk/j2me-soltia usando exclusivamente Java 1.3/1.4 compatible con CLDC 1.1 y MIDP 2.0 (`javax.microedition.midlet.MIDlet`, `javax.microedition.lcdui.game.GameCanvas`, `javax.microedition.rms.RecordStore`, `javax.microedition.media.Manager`).
+- Optimiza la resolución para pantallas clásicas 240x320 (escalable automáticamente al tamaño del Canvas del emulador), controles completos por cruceta/teclado numérico (2/4/6/8 movimiento, 5/FIRE atacar, 1/3/7/9 habilidades de guardián y pociones, Softkeys izquierdo/derecho para Menú/Inventario y Pausa), música/tonos MIDI/TONE de J2ME (`Manager.playTone` / secuencia MIDI) y guardado real con `RecordStore`.
+- Compila con `javac -source 1.3 -target 1.3` (o el nivel mínimo soportado 

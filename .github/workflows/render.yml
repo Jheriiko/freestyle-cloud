@@ -1,0 +1,30 @@
+name: Render Freestyle en la Nube
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar codigo
+        uses: actions/checkout@v4
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fluidsynth ffmpeg python3
+
+      - name: Descargar SoundFont
+        run: |
+          wget https://github.com/urish/cinto/raw/master/sf2/GeneralUser%20GS%20v1.44.sf2 -O soundfont.sf2
+
+      - name: Ejecutar Script
+        run: |
+          SF2=soundfont.sf2 python3 freestyle.py --generar
+
+      - name: Subir Resultados
+        uses: actions/upload-artifact@v4
+        with:
+          name: freestyle-audio
+          path: salida_freestyle/

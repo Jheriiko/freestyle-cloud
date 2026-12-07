@@ -1,0 +1,7 @@
+{
+  "api_keys": {
+    "openrouter": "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"
+  },
+  "provider": "openrouter",
+  "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+}

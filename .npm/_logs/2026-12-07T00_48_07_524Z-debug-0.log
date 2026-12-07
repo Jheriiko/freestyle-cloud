@@ -1,0 +1,36 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@12.2.3
+2 info using node@v26.14.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/.npmrc
+5 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+6 verbose title npm i @google/gemini-cli @google/clasp firebase-tools8mñ
+7 verbose argv "i" "--global" "@google/gemini-cli" "@google/clasp" "firebase-tools8mñ"
+8 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-12-07T00_48_07_524Z-
+9 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-12-07T00_48_07_524Z-debug-0.log
+10 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 verbose stack Error: Invalid tag name "firebase-tools8mñ" of package "firebase-tools8mñ": Tags may not have any characters that encodeURIComponent encodes.
+13 verbose stack     at invalidTagName (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/npm-package-arg/lib/npa.js:141:15)
+13 verbose stack     at fromRegistry (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/npm-package-arg/lib/npa.js:469:13)
+13 verbose stack     at resolve (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/npm-package-arg/lib/npa.js:112:12)
+13 verbose stack     at npa (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/npm-package-arg/lib/npa.js:56:10)
+13 verbose stack     at /data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:688:18
+13 verbose stack     at Array.map (<anonymous>)
+13 verbose stack     at #add (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:686:27)
+13 verbose stack     at #applyUserRequestsToNode (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:657:22)
+13 verbose stack     at #applyUserRequests (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:588:42)
+13 verbose stack     at Arborist.buildIdealTree (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:187:36)
+14 error code EINVALIDTAGNAME
+15 error Invalid tag name "firebase-tools8mñ" of package "firebase-tools8mñ": Tags may not have any characters that encodeURIComponent encodes.
+16 silly unfinished npm timer reify 1796604489044
+17 silly unfinished npm timer reify:loadTrees 1796604489055
+18 silly unfinished npm timer idealTree:userRequests 1796604489085
+19 verbose cwd /data/data/com.termux/files/home
+20 verbose os Linux 5.10.252-android12-9-00009-gf960ed27302b-ab15212796
+21 verbose node v26.14.0
+22 verbose npm  v12.2.3
+23 verbose exit 1
+24 verbose code 1
+25 error A complete log of this run can be found in: /data/data/com.termux/files/home/.npm/_logs/2026-12-07T00_48_07_524Z-debug-0.log
