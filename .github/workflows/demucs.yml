@@ -1,0 +1,41 @@
+name: Separar Cancion con Demucs
+
+on:
+  workflow_dispatch:
+    inputs:
+      audio_url:
+        description: 'URL publica del audio (mp3/wav)'
+        required: true
+        default: 'https://raw.githubusercontent.com/Jheriiko/freestyle-cloud/main/viajando.mp3'
+
+jobs:
+  separar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout codigo
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Instalar FFmpeg y Demucs
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install -U demucs
+
+      - name: Descargar Audio
+        run: |
+          wget "${{ github.event.inputs.audio_url }}" -O input.mp3
+
+      - name: Ejecutar Demucs
+        run: |
+          python -m demucs.separate -n htdemucs_ft -o separated input.mp3
+
+      - name: Subir Resultados
+        uses: actions/upload-artifact@v4
+        with:
+          name: pistas-separadas
+          path: separated/
